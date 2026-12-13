@@ -1,0 +1,5 @@
+from app.models.user import User
+from app.models.movie import Movie
+from app.models.genre import Genre
+from app.models.director import Director
+from app.models.favorite import user_favorites
